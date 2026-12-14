@@ -24,3 +24,17 @@ baixados.txt
 Thumbs.db
 .idea/
 .vscode/
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+
+# node / ferramentas de design e teste
+node_modules/
+.agents/
+package-lock.json
+package.json
+
+# artefatos do Playwright
+test-results/
+playwright-report/
+.playwright-mcp/
+blob-report/
